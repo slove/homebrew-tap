@@ -1,6 +1,6 @@
 cask "tether" do
   version "0.1.0"
-  sha256 "5e32e5c6816821290479a9562f2a2fd552f19820105610ed5999c211c9d36b5f"
+  sha256 "c6a9cf1f1ed3de0ef7d03235a1b7de718a83746888cc6cf25304bfcbba33d1ba"
 
   url "https://github.com/slove/tether/releases/download/v#{version}/Tether-#{version}.dmg"
   name "Tether"
