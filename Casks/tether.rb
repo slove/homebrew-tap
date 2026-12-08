@@ -2,16 +2,16 @@ cask "tether" do
   version "0.1.0"
   sha256 "5e32e5c6816821290479a9562f2a2fd552f19820105610ed5999c211c9d36b5f"
 
-  url "https://github.com/slove/Tether/releases/download/v#{version}/Tether-#{version}.dmg"
+  url "https://github.com/slove/tether/releases/download/v#{version}/Tether-#{version}.dmg"
   name "Tether"
   desc "Fast native macOS terminal, SSH, SFTP, and database workspace"
-  homepage "https://github.com/slove/Tether"
+  homepage "https://github.com/slove/tether"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Tether.app"
 
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/Tether.app"],
                    sudo: false
