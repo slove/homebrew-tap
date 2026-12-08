@@ -1,6 +1,6 @@
 cask "tether" do
   version "0.1.0"
-  sha256 "f9f4610ec110ca402aedb48500ed94769f51179d08ab6f7bc8d481c61a204580"
+  sha256 "8a672666d70c5167198857690c53f198c6b55ee03e698942d83809e3e1a15964"
 
   url "https://github.com/slove/Tether/releases/download/v#{version}/Tether-#{version}.dmg"
   name "Tether"
@@ -19,9 +19,9 @@ cask "tether" do
 
   zap trash: [
     "~/Library/Application Support/Tether",
-    "~/Library/Application Support/ge.cangbao.Tether",
-    "~/Library/Caches/ge.cangbao.Tether",
-    "~/Library/Preferences/ge.cangbao.Tether.plist",
-    "~/Library/Saved Application State/ge.cangbao.Tether.savedState",
+    "~/Library/Application Support/info.slove.Tether",
+    "~/Library/Caches/info.slove.Tether",
+    "~/Library/Preferences/info.slove.Tether.plist",
+    "~/Library/Saved Application State/info.slove.Tether.savedState",
   ]
 end
