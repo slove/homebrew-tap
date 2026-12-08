@@ -11,12 +11,6 @@ cask "tether" do
 
   app "Tether.app"
 
-  postflight_steps do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "/Applications/Tether.app"],
-                   sudo: false
-  end
-
   zap trash: [
     "~/Library/Application Support/Tether",
     "~/Library/Application Support/info.slove.Tether",
