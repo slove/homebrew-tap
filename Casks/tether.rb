@@ -19,7 +19,9 @@ cask "tether" do
 
   zap trash: [
     "~/Library/Application Support/Tether",
-    "~/Library/Preferences/com.slove.tether.plist",
-    "~/Library/Saved Application State/com.slove.tether.savedState",
+    "~/Library/Application Support/ge.cangbao.Tether",
+    "~/Library/Caches/ge.cangbao.Tether",
+    "~/Library/Preferences/ge.cangbao.Tether.plist",
+    "~/Library/Saved Application State/ge.cangbao.Tether.savedState",
   ]
 end
